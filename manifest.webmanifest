@@ -5,5 +5,12 @@
   "display": "standalone",
   "background_color": "#f3f6fb",
   "theme_color": "#123d78",
-  "icons": []
+  "icons": [
+    {
+      "src": "assets/school-logo.jpg",
+      "sizes": "1536x1536",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
 }
