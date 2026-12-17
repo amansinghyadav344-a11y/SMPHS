@@ -1,0 +1,20 @@
+{
+  "name": "smphs-school-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "http-server . -p 4173",
+    "build": "rm -rf dist && mkdir -p dist && cp index.html app.js sw.js manifest.webmanifest dist/ && cp -R assets dist/",
+    "android:sync": "cap sync android",
+    "android:build": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0",
+    "http-server": "^14.1.1",
+    "@capacitor/assets": "^3.0.5"
+  }
+}

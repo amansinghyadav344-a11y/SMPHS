@@ -1,0 +1,6 @@
+{
+  "appId": "in.smphs.school",
+  "appName": "SMPHS",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
