@@ -16,10 +16,10 @@ PWA:
 Android APK:
 - Requires Android Studio, Android SDK, JDK 17 and internet for Gradle dependencies.
 - npm install
-- npm run build
+- npx cap add android
 - npx cap sync android
-- npm run android:build
-- Debug APK: android/app/build/outputs/apk/debug/app-debug.apk
+- npx cap open android
+- Android Studio > Build > Build APK(s)
 
 Important:
 This is a functional local prototype, not production-ready school ERP. Data stored per device/browser. No live sharing between phones without a communication link (LAN/Wi-Fi/Bluetooth/internet). Backup/restore moves data manually. No authentication/encryption or concurrent sync yet. Do not enter real Aadhaar or sensitive student data until security, access control, encrypted storage and backups are implemented. Government holidays are not prefilled; calendar calculates weekdays only, add verified holidays year by year. TC is a draft preview and needs verification/authorization.
